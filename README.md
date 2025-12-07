@@ -235,12 +235,10 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDI0Wge3VTum0d_VgViA5NI4cHU7eGJK68",
-  authDomain: "assairment--9.firebaseapp.com",
-  projectId: "assairment--9",
-  storageBucket: "assairment--9.firebasestorage.app",
-  messagingSenderId: "168057864503",
-  appId: "1:168057864503:web:3c48f4aa34a18c2b7cdab2",
+
+//generate firebase key -> add web then generate key :
+https://console.firebase.google.com/u/0/project/assairment-11-ddac8/settings/general/web:MWM0YWVlMWQtMjk1Zi00MjI2LWE2OGUtNjQ5MzJkOWJjZjk4
+
 };
 
 // Initialize Firebase
@@ -354,6 +352,7 @@ Code For Counting Ass-10 on 60 Marks : (marks60)-ass10#inc-ExM25
 ASSAIREMENT : 11
 
 client git repo: https://github.com/Sihambintahabib-ux/assairment-11-client.git
+
 server git repo: https://github.com/Sihambintahabib-ux/assairment-11-server.git
 live link : https://sihambintahabib-assairment11.surge.sh/
 admin account : siham04081068@student.ndub.edu.bd
